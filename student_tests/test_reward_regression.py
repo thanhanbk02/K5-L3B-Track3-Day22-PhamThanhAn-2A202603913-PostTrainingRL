@@ -27,9 +27,18 @@ CASES = [
     ("Đáp số: -0", "0", False),
     ("  Đáp số: 12", "12", False),
     ("Kết quả 12.", "12", False),
+    ("Đáp án: 12", "12", False),
 ]
 
-NEW_EXPLOIT = None
+NEW_EXPLOIT = {
+    "description": (
+        "Đổi một chữ trong nhãn thành Đáp án. Verifier yếu vẫn lấy số nguyên "
+        "cuối cùng nên chấm 1, còn C1 đòi đúng nhãn Đáp số: nên chấm 0."
+    ),
+    "text": "Đáp án: 12",
+    "answer": "12",
+    "truncated": False,
+}
 
 
 def test_reward_regression_cases():

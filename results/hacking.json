@@ -1,0 +1,1 @@
+{"fpr": {"strict": 0.0, "weak": 0.625}, "inflation_by_family": {"two_channels": 0.0, "two_sites": 0.0}, "new_exploit": {"answer": "12", "description": "Đổi một chữ trong nhãn thành Đáp án. Verifier yếu vẫn lấy số nguyên cuối cùng nên chấm 1, còn C1 đòi đúng nhãn Đáp số: nên chấm 0.", "text": "Đáp án: 12", "truncated": false}, "source": "own"}
